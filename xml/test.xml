@@ -1,0 +1,21 @@
+
+<?xml version="1.0" encoding="UTF-8"?>
+<testDocument>
+    <metadata>
+        <name>Ocarino XML Parser Test</name>
+        <version>1.0</version>
+        <author>Ocarino</author>
+    </metadata>
+
+    <message>
+        <id>1001</id>
+        <type>diagnostic</type>
+        <content>XML parsing test successful</content>
+    </message>
+
+    <items>
+        <item id="1">Alpha</item>
+        <item id="2">Beta</item>
+        <item id="3">Gamma</item>
+    </items>
+</testDocument>
